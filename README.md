@@ -12,8 +12,8 @@ An ITAM machine learning team project that classifies a sample image in the brow
 ## Run locally
 
 ```sh
-git clone https://github.com/DiegoHuesos/ImageRecognition.git
-cd ImageRecognition
+git clone https://github.com/DiegoHuesos/tensorflow-js-image-recognition-project.git
+cd tensorflow-js-image-recognition-project
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
