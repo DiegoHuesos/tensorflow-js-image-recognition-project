@@ -17,7 +17,15 @@ cd tensorflow-js-image-recognition-project
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8000/` and wait for the predictions to appear below **Random Image**. Click **Cambiar imagen** to request another sample. To try the webcam demo, allow camera access and click a class button while the object or gesture is visible. Repeat to collect examples for each category.
+Open `http://127.0.0.1:8000/` and wait for the predictions to appear below **Random Image**. Click **Cambiar imagen** to request another sample. To try the webcam demo, select **Allow** in the camera permission prompt and click a class button while the object or gesture is visible. Repeat to collect examples for each category.
+
+![Edge asking for camera access on localhost](docs/screenshots/camera-permission.png)
+
+## Webcam demo
+
+The live demo shows the pretrained MobileNet prediction and the custom KNN class for the same frame. In this capture, MobileNet predicted **sunscreen** and KNN predicted **OK**. The sample image and its predictions appear on the left.
+
+![Sample image predictions beside live MobileNet and KNN webcam predictions](docs/screenshots/webcam-classification.png)
 
 ## How classification works
 
