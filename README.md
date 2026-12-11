@@ -50,6 +50,6 @@ The test verified model loading and inference without camera access. The sample 
 ## Team
 
 - Carlos Delgado
-- Andres Quevedo
-- Diego Hernández
 - Mariano Franco
+- Diego Hernández
+- Andres Quevedo
