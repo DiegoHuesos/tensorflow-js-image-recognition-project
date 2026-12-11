@@ -2,14 +2,20 @@
 
 An ITAM machine learning team project that classifies a sample image in the browser and lets users train a classifier for custom categories using webcam examples.
 
-## Requirements
+![Sample image predictions beside live MobileNet and KNN webcam predictions](docs/screenshots/webcam-classification.png)
+
+The demo shows the sample image on the left and live webcam results on the right. For the same webcam frame, MobileNet predicted **sunscreen** and the custom KNN classifier predicted **OK**.
+
+## Run locally
+
+### Requirements
 
 - A modern browser with JavaScript enabled.
 - An internet connection to load the JavaScript libraries from jsDelivr, download the pretrained model, and retrieve sample images from Picsum.
 - Python 3 to use the local server in the steps below. The app itself consists of static HTML and JavaScript and requires no npm install or build.
 - A webcam and browser camera permission for the live demo and custom classes. The sample image can be classified without a camera.
 
-## Run locally
+### Start the app
 
 ```sh
 git clone https://github.com/DiegoHuesos/tensorflow-js-image-recognition-project.git
@@ -17,15 +23,11 @@ cd tensorflow-js-image-recognition-project
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8000/` and wait for the predictions to appear below **Random Image**. Click **Cambiar imagen** to request another sample. To try the webcam demo, select **Allow** in the camera permission prompt and click a class button while the object or gesture is visible. Repeat to collect examples for each category.
+1. Open `http://127.0.0.1:8000/` and wait for predictions under **Random Image**. Click **Cambiar imagen** to request another sample.
+2. For the webcam demo, select **Allow** when the browser asks for camera access.
+3. Click a class button while the object or gesture is visible. Repeat to collect examples for each category.
 
 ![Edge asking for camera access on localhost](docs/screenshots/camera-permission.png)
-
-## Webcam demo
-
-The live demo shows the pretrained MobileNet prediction and the custom KNN class for the same frame. In this capture, MobileNet predicted **sunscreen** and KNN predicted **OK**. The sample image and its predictions appear on the left.
-
-![Sample image predictions beside live MobileNet and KNN webcam predictions](docs/screenshots/webcam-classification.png)
 
 ## How classification works
 
